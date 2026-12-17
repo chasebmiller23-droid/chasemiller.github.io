@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123341);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eef1);--soft:light-dark(#4a5d68,#9fb4bd);--brown:light-dark(#a8551b,#e0965c);--mag:light-dark(#d6127e,#ff5fb0);--line:light-dark(#d9ddd2,#22404d)}
+:root{color-scheme:light dark;--sea:light-dark(#b8232f,#7a1520);--land:light-dark(#ffffff,#141010);--ink:light-dark(#1b1b1b,#efe9e4);--soft:light-dark(#5a5a5a,#b3aaa4);--brown:light-dark(#b8232f,#ff8a8e);--mag:light-dark(#b08a1e,#e0b94a);--line:light-dark(#e6e1da,#3a2f2c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--land);color:var(--ink);font:17px/1.7 Overpass,system-ui,sans-serif;overflow-x:clip}
@@ -28,11 +28,11 @@ a{color:var(--brown)}
 <style>
 .hero{background:var(--sea);padding:48px 0 40px}
 .hero .wrap{max-width:820px}
-.kicker{color:var(--brown);font-weight:600;margin-bottom:12px}
-.hero h1{font-size:clamp(32px,4.6vw,50px)}
+.kicker{color:#f3d9a4;font-weight:600;margin-bottom:12px}
+.hero h1{color:#fff;font-size:clamp(32px,4.6vw,50px)}
 .hero h1 small{display:block;font-size:.5em;font-weight:600;line-height:1.3;margin-top:14px}
-.by{font-size:15px;color:var(--soft);margin-top:22px}
-.by b{color:var(--ink)}
+.by{font-size:15px;color:#f4d6d8;margin-top:22px}
+.by b{color:#fff}
 .stats{background:var(--land);border-radius:4px;padding:24px;display:grid;gap:18px}
 .stat{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;align-items:baseline}
 .stat .n{font-size:clamp(40px,6vw,60px);font-weight:800;line-height:1;grid-row:span 2}
@@ -75,6 +75,14 @@ figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.4}
 <h2>Background: Made in China 2025</h2>
 <p>Made in China 2025 was an economic development program created by the Chinese government to advance technological development, targeting 10 key industries, including EVs (also called new energy vehicles (NEVs)), as well as aviation and space equipment (U.S.-China Economic and Security Review Commission). The plan was released in 2015, with a goal of making immense technological progress to turn China into a manufacturing power that relies less on foreign technology. For new energy vehicles, the main goal of the plan was to increase production of new energy vehicles, capturing 80% of the domestic market share for new energy vehicles in China, and owning the entire NEV supply chain to reduce reliance on foreign countries (U.S.-China Economic and Security Review Commission). While Chinese automakers were behind the rest of the world in internal combustion vehicles, the government sought to leapfrog them by moving directly to electric vehicles. The main goals for the aviation sector outlined in this plan were to ramp up production of both narrow and wide body airliners, while capturing small amounts of the domestic market share and advancing new aviation technologies, such as airplane engines (U.S.-China Economic and Security Review Commission). This was China’s attempt to compete with giants like Boeing and Airbus that had dominated the commercial aviation industry for the last half of a century.</p>
 
+<style>
+.chart{margin:30px 0 34px}
+.chart img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:4px;padding:8px}
+.chart figcaption{font-size:13px;color:var(--soft);margin-top:8px;line-height:1.45}
+</style>
+<figure class="chart"><img src="images/nevgoals.png" alt="Table of Made in China 2025 new energy vehicle targets, all met" loading="lazy"><figcaption>Made in China 2025 targets for new energy vehicles: every target met. Source: U.S.-China Economic and Security Review Commission (2025).</figcaption></figure>
+<figure class="chart"><img src="images/aviationgoals.png" alt="Table of Made in China 2025 aviation targets, none met" loading="lazy"><figcaption>Made in China 2025 targets for aviation: every target missed. Source: U.S.-China Economic and Security Review Commission (2025).</figcaption></figure>
+
 
 <style>
 .fig{margin:36px 0 40px;border-top:3px solid var(--ink);padding-top:14px}
@@ -92,6 +100,8 @@ figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.4}
 </style>
 <h2>The EV vs. COMAC playbook</h2>
 <p>The Chinese government mainly supported EVs through subsidies for customers, rather than providing support to the manufacturer itself. As reported by CSIS, China has spent at least $230.8 billion to support the EV industry from 2009 to 2023, with over half going to exempting electric vehicle purchases from China’s mandatory 10% sales tax (Kennedy, 2024). Providing subsidies to customers resulted in fierce competition between hundreds of EV companies, all fighting for customers that were incentivized to buy their vehicles. At its peak around 2019, China had around 500 registered EV makers (Bloomberg). Local governments have also supported EV makers, with the city of Hefei putting billions of yuan from government-controlled investment funds into electric vehicle maker NIO (TechNode). Once the market grew crowded and companies were very stabilized, the Chinese central government cut its rebates in 2022 and fully ended them in 2023, so that weaker, less competitive companies dropped out of the market (Kennedy, 2024).</p>
+
+<figure class="chart"><img src="images/figure11.png" alt="Bar chart of the 25 companies receiving the largest direct government grants in 2024, with BYD second" loading="lazy"><figcaption>Top companies receiving direct government grants in 2024 (billion RMB). Source: Rhodium Group (2026), Figure 11.</figcaption></figure>
 <p>The playbook for the commercial aviation industry, however, went in an opposite direction with regards to industry support. In 2006, the government set very ambitious goals to create large passenger aircraft, and in 2008 COMAC was created as a state-owned enterprise to build them (Naughton). Instead of having multiple companies compete for the attention of airlines, they created a company and created the rest of the Chinese commercial aviation market around it. The Chinese government supplied a central vision, funding and even customers with over 1000 orders for the C919 coming from just Chinese airlines (Global Sources). A majority of its recent deliveries have also been to China’s three largest state-owned airlines: Air China, China Eastern and China Southern, so the central government is both the producer and the buyer (ch-aviation). COMAC didn’t start out trying to do everything on its own, buying more complex parts such as engines from western suppliers (Global Sources). These two differing approaches have resulted in very different meanings of “state-backed” for both companies.</p>
 
 
@@ -102,6 +112,8 @@ figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.4}
 
 <h2>Why the playbooks differ</h2>
 <p>There are many reasons why the Chinese government has gone with different strategies to support both industries, the first of which being technological differences between the two industries, as well as their production volume. Manufacturing improves with repetition and each build teaches you something new, so the more units you build, the quicker you can learn and improve your manufacturing. In 2025, BYD sold about 4.55 million vehicles (The Nation Thailand), while COMAC only delivered 15 C919s (Global Sources). With millions of customers nationwide, EV makers are able to improve their products and manufacturing quickly, and because of fierce competition with other companies, they are more or less forced to. On the other hand, airliners can take a decade or more to develop and most foreign airlines won’t purchase them until they are certified by EASA, Europe’s aviation regulator, which is a process that experts expect to take 3-6 years (Nelson). Splitting such a small market between several competing firms would have left little experience to be gained for each company, and would likely result in bankruptcy for most companies. Therefore, backing a single company was the best option, at least in a strategic sense.</p>
+
+<figure class="chart"><img src="images/figure5csis.png" alt="Line chart of narrow-body jet deliveries 2020 to 2025, with COMAC far below Airbus and Boeing" loading="lazy"><figcaption>Narrow-body jet deliveries, 2020–2025: COMAC’s C919 compared with Airbus and Boeing. Source: Kennedy (2026b), CSIS; chart by Sabina Hung/CSIS.</figcaption></figure>
 
 
 <style>
@@ -116,6 +128,7 @@ figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.4}
 
 
 <h2>Each playbook has a price</h2>
+<figure class="chart"><img src="images/figure21.png" alt="Bubble chart of changes in China’s global export share by sector, with automotive rising sharply and aerospace nearly flat" loading="lazy"><figcaption>Change in China’s global export share by sector, 2014–2019 vs. 2019–2024: automotive surged while aerospace barely moved. Source: Rhodium Group (2026), Figure 22; data from the International Trade Center.</figcaption></figure>
 <p>While both plans may seem successful on paper, neither have been a clean success. By shaping the EV market, China gained scale and cost leadership in the worldwide market, but at the expense of overcapacity and a destructive price war. By March 2026, discounts for BYD cars reached a record 10% (Burnett) and profit margins across the Chinese industry dropped to a thin 2.9% in Q1 2026 (Caixin Global). Fierce competition in the domestic EV market made them cheap at first, but is now pushing these companies toward losses.</p>
 <p>On the other hand, COMAC had many orders filled for its planes, but filled orders can’t supply experience, parts and foreign approval. The C919 still depends on western engines and avionics parts, with the foreign made LEAP 1-C engines facing export scrutiny from the US back in 2025 (ch-aviation). Furthermore, COMAC delivered only 15 out of 75 jets it had targeted for that year (Global Sources). The program lacks economies of scale and aviation manufacturing experience that a filled order book can’t create on its own.</p>
 
