@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What does "state-backed" really mean?</title>
+<title>What Does "State-Backed" Really Mean?</title>
 <meta name="description" content="BYD and COMAC are both called state-backed, but Beijing supported them in opposite ways. A look at what that label hides about Chinese industrial policy.">
-<meta property="og:title" content="What does “state-backed” really mean?">
+<meta property="og:title" content="What Does “State-Backed” Really Mean?">
 <meta property="og:description" content="BYD and COMAC are both called state-backed, but Beijing supported them in opposite ways. A look at what that label hides about Chinese industrial policy.">
 <meta property="og:type" content="article">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23b8232f'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23f3d9a4' stroke-width='3'/%3E%3Crect x='23' y='23' width='18' height='18' fill='%23fff8ee'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Yeseva+One&family=Lora:ital,wght@0,500;0,600;1,400&family=Oswald:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--sea:light-dark(#b8232f,#7a1520);--land:light-dark(#ffffff,#141010);--ink:light-dark(#1b1b1b,#efe9e4);--soft:light-dark(#5a5a5a,#b3aaa4);--brown:light-dark(#b8232f,#ff8a8e);--mag:light-dark(#b08a1e,#e0b94a);--line:light-dark(#e6e1da,#3a2f2c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -21,18 +22,32 @@ p{margin:0 0 20px}
 a{color:var(--brown)}
 .wrap{max-width:720px;margin:0 auto;padding:0 20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* key fret (huiwen) background texture */
+body{position:relative;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M4 36V4h32v28H12V12h16v12h-8' fill='none' stroke='%231b1b1b' stroke-width='1.6'/%3E%3C/svg%3E") repeat 0 0/48px 48px;opacity:.05}
+@media (prefers-color-scheme:dark){body::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M4 36V4h32v28H12V12h16v12h-8' fill='none' stroke='%23efe9e4' stroke-width='1.6'/%3E%3C/svg%3E");opacity:.06}}
+@media print{body::before{display:none}}
 </style>
 </head>
 <body>
+<div class="progress" aria-hidden="true"><span></span></div>
 
 <style>
-.hero{background:var(--sea);padding:48px 0 40px}
-.hero .wrap{max-width:820px}
+.hero{background:transparent;padding:28px 16px 8px;position:relative}
+.hero .wrap{max-width:860px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='16'%3E%3Crect width='32' height='16' fill='%23b8232f'/%3E%3Cg fill='%23b8232f' stroke='%23ffffff' stroke-opacity='.13' stroke-width='1.1'%3E%3Cg transform='translate(0%2C0)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3Cg transform='translate(32%2C0)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3Cg transform='translate(16%2C8)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3Cg transform='translate(0%2C16)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3Cg transform='translate(32%2C16)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat 0 0/40px 20px,var(--sea);border-radius:20px;padding:44px 60px 42px;box-sizing:border-box;position:relative;overflow:hidden}
+.hero .wrap::before,.hero .wrap::after{content:"";position:absolute;width:44px;height:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M2 42V2h40M10 34V10h24v12h-12' fill='none' stroke='%23f3d9a4' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat 0 0/100% 100%;pointer-events:none}
+@media (prefers-color-scheme:dark){.hero .wrap{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='16'%3E%3Crect width='32' height='16' fill='%237a1520'/%3E%3Cg fill='%237a1520' stroke='%23ffffff' stroke-opacity='.13' stroke-width='1.1'%3E%3Cg transform='translate(0%2C0)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3Cg transform='translate(32%2C0)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3Cg transform='translate(16%2C8)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3Cg transform='translate(0%2C16)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3Cg transform='translate(32%2C16)'%3E%3Ccircle r='16'/%3E%3Ccircle r='12'/%3E%3Ccircle r='8'/%3E%3Ccircle r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}}
+.hero .wrap::before{top:12px;left:12px}
+.hero .wrap::after{bottom:12px;right:12px;transform:rotate(180deg)}
+@media(max-width:600px){.hero{padding:14px 12px 4px}.hero .wrap{border-radius:16px;padding:40px 28px 40px}.hero .wrap::before,.hero .wrap::after{width:30px;height:30px}.hero .wrap::before{top:9px;left:9px}.hero .wrap::after{bottom:9px;right:9px}}
+
+.masthead{font-family:"Yeseva One",Georgia,serif;font-weight:400;color:#f3d9a4;font-size:clamp(18px,2.4vw,22px);line-height:1.2;letter-spacing:.01em;margin-bottom:22px}
 .kicker{color:#f3d9a4;font-weight:600;margin-bottom:12px}
 .hero h1{color:#fff;font-size:clamp(32px,4.6vw,50px)}
-.hero h1 small{display:block;font-size:.5em;font-weight:600;line-height:1.3;margin-top:14px}
-.by{font-size:15px;color:#f4d6d8;margin-top:22px}
-.by b{color:#fff}
+.hero h1 small{display:block;font-family:Lora,Georgia,serif;font-style:italic;font-weight:400;font-size:.52em;line-height:1.3;margin-top:14px;color:#f4d6d8;letter-spacing:0}
+.by{font-family:Lora,Georgia,serif;font-weight:500;font-size:16px;color:#f4d6d8;margin-top:22px;line-height:1.45}
+.by b{color:#fff;font-weight:600}
 .stats{background:var(--land);border-radius:4px;padding:24px;display:grid;gap:18px}
 .stat{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;align-items:baseline}
 .stat .n{font-size:clamp(40px,6vw,60px);font-weight:800;line-height:1;grid-row:span 2}
@@ -44,20 +59,30 @@ a{color:var(--brown)}
 <header class="hero">
   <div class="wrap">
     <div>
-      <div class="kicker">Chinese industrial policy</div>
-      <h1>What does “state-backed” really mean?<small>What BYD and COMAC reveal about Chinese industrial policy</small></h1>
-      <div class="by"><b>Chase Miller</b> · December 2026</div>
+      <div class="masthead">The China Economy Brief</div>
+      <h1>What Does “State-Backed” Really Mean?<small>What BYD and COMAC Reveal About Chinese Industrial Policy</small></h1>
+      <div class="by"><b>Chase Miller</b><br>December 16, 2026</div>
     </div>
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap"><style>
+main.wrap{position:relative}
+.cc{display:block;font-family:Lora,Georgia,serif;margin:28px 0 -14px;padding:12px 14px;background:var(--land);border:1px solid var(--line);border-top:3px solid var(--brown);border-radius:8px;font-size:13px;line-height:1.4;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.cc b{display:block;font-family:Oswald,"Arial Narrow",sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--brown);font-weight:500;margin-bottom:5px;line-height:1.25}
+.cc span{display:block;color:var(--ink)}
+.cc em{display:block;font-style:normal;color:var(--soft);margin-top:6px;font-size:12.5px;line-height:1.5}
+.cc small{display:block;color:var(--soft);font-size:12px;margin-top:3px}
+@media(min-width:1260px){.cc{position:absolute;left:calc(100% + 36px);width:220px;margin:6px 0 0}}
+@media print{.cc{position:static;width:auto;margin:16px 0 0}}
+</style>
+
 <style>
 .lede{margin-top:44px}
 .lede p:first-child::first-letter{font-size:3.2em;float:left;line-height:.9;font-weight:800;padding:6px 8px 0 0;color:var(--brown)}
 </style>
 <div class="lede">
-<p>Over the past few years, BYD (Build Your Dreams) has made headlines as the world’s leading producer of electric vehicles, both in China and worldwide. They are debuting groundbreaking technology for the electric vehicle market and automobiles as a whole, including jumping cars and cars that can gain 249 miles of range with 5 minutes of charging. On the other hand, COMAC (Commercial Aircraft Corporation of China) has also made headlines for very different reasons, namely falling behind on production targets. They targeted a production rate of 75 units last year, but only managed to produce 15. Both companies are often described as state-backed, but one is touted as a technological and manufacturing champion, while the other is lauded as slow and incapable. BYD and COMAC are both state backed, but the Chinese government has supported them in different ways, by shaping a competitive market for electric vehicles while building a state-owned aviation powerhouse, because both industries differ in their technological needs, strategic importance and economic needs.</p>
+<p>Over the past few years, BYD (Build Your Dreams) has made headlines as the world’s leading producer of electric vehicles, both in China and worldwide. They are debuting groundbreaking technology for the electric vehicle market and automobiles as a whole, including jumping cars and cars that can gain 249 miles of range with 5 minutes of charging. On the other hand, COMAC (Commercial Aircraft Corporation of China) has also made headlines for very different reasons, namely falling behind on production targets. They targeted 75 deliveries last year, but only managed to deliver 15. Both companies are often described as state-backed, but one is touted as a technological and manufacturing champion, while the other is criticized as slow and incapable. BYD and COMAC are both state backed, but the Chinese government has supported them in different ways, by shaping a competitive market for electric vehicles while building a state-owned aviation powerhouse, because both industries differ in their technological needs, strategic importance and economic needs.</p>
 
 </div>
 <style>
@@ -68,20 +93,21 @@ figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.4}
 @media(max-width:560px){.photos{grid-template-columns:1fr}}
 </style>
 <div class="photos">
-  <figure><img src="images/byd.jpg" alt="A BYD electric car" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>A BYD electric car. Photo: ADD CREDIT, via Wikimedia Commons</figcaption></figure>
-  <figure><img src="images/c919.jpg" alt="A COMAC C919 airliner" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>The COMAC C919. Photo: ADD CREDIT, via Wikimedia Commons</figcaption></figure>
+  <figure><img src="images/byddolphinsurf.jpg" alt="A lime-green BYD Dolphin Surf compact electric car parked on grass" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>The BYD Dolphin Surf, sold in China as the Seagull, is one of BYD's low-cost compact EVs. Photo: Wikimedia Commons.</figcaption></figure>
+  <figure><img src="images/comacc919.jpg" alt="A COMAC C919 airliner in green and blue livery taking off" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>A COMAC C919 flight-test aircraft taking off. Photo: Wikimedia Commons.</figcaption></figure>
 </div>
 
-<h2>Background: Made in China 2025</h2>
-<p>Made in China 2025 was an economic development program created by the Chinese government to advance technological development, targeting 10 key industries, including EVs (also called new energy vehicles (NEVs)), as well as aviation and space equipment (U.S.-China Economic and Security Review Commission). The plan was released in 2015, with a goal of making immense technological progress to turn China into a manufacturing power that relies less on foreign technology. For new energy vehicles, the main goal of the plan was to increase production of new energy vehicles, capturing 80% of the domestic market share for new energy vehicles in China, and owning the entire NEV supply chain to reduce reliance on foreign countries (U.S.-China Economic and Security Review Commission). While Chinese automakers were behind the rest of the world in internal combustion vehicles, the government sought to leapfrog them by moving directly to electric vehicles. The main goals for the aviation sector outlined in this plan were to ramp up production of both narrow and wide body airliners, while capturing small amounts of the domestic market share and advancing new aviation technologies, such as airplane engines (U.S.-China Economic and Security Review Commission). This was China’s attempt to compete with giants like Boeing and Airbus that had dominated the commercial aviation industry for the last half of a century.</p>
-
+<h2>Made in China 2025</h2>
+<aside class="cc" aria-label="Course connection"><b>Revolutionary Culture</b><span>Mao Zedong, “Talks at the Yan’an Forum”</span><em>In 1942 Mao was arguing that art should serve the political aims of the Party. Made in China 2025 is very much the same in principle when it comes to industry: the state defines the national priorities and expects the entire sector to serve those priorities. The difference is in the mechanism. Yan’an was all about direct control. The EV playbook is all about market incentives.</em></aside>
+<p>Made in China 2025 was an economic development program created by the Chinese government to advance technological development, targeting 10 key industries, including EVs (also called new energy vehicles (NEVs)), as well as aviation and space equipment (U.S.-China Economic and Security Review Commission). The plan was released in 2015, with a goal of making immense technological progress to turn China into a manufacturing power that relies less on foreign technology. For new energy vehicles, the main goal of the plan was to increase production of new energy vehicles, capturing 80% of the domestic market share for new energy vehicles in China, and owning the entire NEV supply chain to reduce reliance on foreign countries (U.S.-China Economic and Security Review Commission). While Chinese automakers were behind the rest of the world in internal combustion vehicles, the government sought to leapfrog them by moving directly to electric vehicles.</p>
+<figure class="chart"><img src="images/nevgoals.png" alt="Table of Made in China 2025 new energy vehicle targets, all met" loading="lazy"><figcaption>Made in China 2025 targets for new energy vehicles. Source: U.S.-China Economic and Security Review Commission (2025).</figcaption></figure>
+<p>The main goals for the aviation sector outlined in this plan were to ramp up production of both narrow and wide body airliners, while capturing small amounts of the domestic market share and advancing new aviation technologies, such as airplane engines (U.S.-China Economic and Security Review Commission). This was China’s attempt to compete with giants like Boeing and Airbus that had dominated the commercial aviation industry for the last half of a century.</p>
+<figure class="chart"><img src="images/aviationgoals.png" alt="Table of Made in China 2025 aviation targets, none met" loading="lazy"><figcaption>Made in China 2025 targets for aviation. Source: U.S.-China Economic and Security Review Commission (2025).</figcaption></figure>
 <style>
 .chart{margin:30px 0 34px}
 .chart img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:4px;padding:8px}
 .chart figcaption{font-size:13px;color:var(--soft);margin-top:8px;line-height:1.45}
 </style>
-<figure class="chart"><img src="images/nevgoals.png" alt="Table of Made in China 2025 new energy vehicle targets, all met" loading="lazy"><figcaption>Made in China 2025 targets for new energy vehicles: every target met. Source: U.S.-China Economic and Security Review Commission (2025).</figcaption></figure>
-<figure class="chart"><img src="images/aviationgoals.png" alt="Table of Made in China 2025 aviation targets, none met" loading="lazy"><figcaption>Made in China 2025 targets for aviation: every target missed. Source: U.S.-China Economic and Security Review Commission (2025).</figcaption></figure>
 
 
 <style>
@@ -98,22 +124,23 @@ figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.4}
 .y{color:var(--brown)}.x{color:var(--mag)}
 @media(max-width:560px){.cards{grid-template-columns:1fr}}
 </style>
-<h2>The EV vs. COMAC playbook</h2>
-<p>The Chinese government mainly supported EVs through subsidies for customers, rather than providing support to the manufacturer itself. As reported by CSIS, China has spent at least $230.8 billion to support the EV industry from 2009 to 2023, with over half going to exempting electric vehicle purchases from China’s mandatory 10% sales tax (Kennedy, 2024). Providing subsidies to customers resulted in fierce competition between hundreds of EV companies, all fighting for customers that were incentivized to buy their vehicles. At its peak around 2019, China had around 500 registered EV makers (Bloomberg). Local governments have also supported EV makers, with the city of Hefei putting billions of yuan from government-controlled investment funds into electric vehicle maker NIO (TechNode). Once the market grew crowded and companies were very stabilized, the Chinese central government cut its rebates in 2022 and fully ended them in 2023, so that weaker, less competitive companies dropped out of the market (Kennedy, 2024).</p>
+<h2>The EV vs. COMAC Playbook</h2>
+<aside class="cc" aria-label="Course connection"><b>Revolutionary Culture</b><span>Martin &amp; Chen, “From Folk to Mass Dance”</span><em>In the 1940s the Party took rural yangge and re-shaped it into a form of revolutionary propaganda. Its descendant, square dancing, became something that people simply did on their own. EVs followed a similar arc: the state created the market with subsidies, then consumers and competing companies took over, and the industry kept growing after rebates ended in 2023.</em></aside>
+<p>The Chinese government mainly supported EVs through subsidies for customers, rather than providing support to the manufacturer itself. As reported by CSIS, China has spent at least $230.8 billion to support the EV industry from 2009 to 2023, with over half going to exempting electric vehicle purchases from China’s mandatory 10% sales tax (Kennedy, 2024). Providing subsidies to customers resulted in fierce competition between hundreds of EV companies, all fighting for customers that were incentivized to buy their vehicles. At its peak around 2019, China had around 500 registered EV makers (Bloomberg). Local governments have also supported EV makers, with the city of Hefei putting billions of yuan from government-controlled investment funds into electric vehicle maker NIO (TechNode). Once the market had grown crowded and matured, the Chinese central government cut its rebates in 2022 and fully ended them in 2023, so that weaker, less competitive companies dropped out of the market (Kennedy, 2024).</p>
 
 <figure class="chart"><img src="images/figure11.png" alt="Bar chart of the 25 companies receiving the largest direct government grants in 2024, with BYD second" loading="lazy"><figcaption>Top companies receiving direct government grants in 2024 (billion RMB). Source: Rhodium Group (2026), Figure 11.</figcaption></figure>
-<p>The playbook for the commercial aviation industry, however, went in an opposite direction with regards to industry support. In 2006, the government set very ambitious goals to create large passenger aircraft, and in 2008 COMAC was created as a state-owned enterprise to build them (Naughton). Instead of having multiple companies compete for the attention of airlines, they created a company and created the rest of the Chinese commercial aviation market around it. The Chinese government supplied a central vision, funding and even customers with over 1000 orders for the C919 coming from just Chinese airlines (Global Sources). A majority of its recent deliveries have also been to China’s three largest state-owned airlines: Air China, China Eastern and China Southern, so the central government is both the producer and the buyer (ch-aviation). COMAC didn’t start out trying to do everything on its own, buying more complex parts such as engines from western suppliers (Global Sources). These two differing approaches have resulted in very different meanings of “state-backed” for both companies.</p>
+<aside class="cc" aria-label="Course connection"><b>Revolutionary Culture</b><span>Jiang Qing, “On the Revolution in Peking Opera”; <i>Red Detachment of Women</i></span><em>During the Cultural Revolution a very small number of ‘model’ operas got the resources and the guaranteed audience that they needed, the rest were effectively sidelined. COMAC follows the same model, with the state-owned airlines as its guaranteed customers. The operas show the trade-off: scale and polish, but little competition to drive improvement.</em></aside>
+<p>The playbook for the commercial aviation industry, however, went in an opposite direction with regard to industry support. In 2006, the government set very ambitious goals to create large passenger aircraft, and in 2008 COMAC was created as a state-owned enterprise to build them (Naughton). Instead of having multiple companies compete for the attention of airlines, they created a company and created the rest of the Chinese commercial aviation market around it. The Chinese government supplied a central vision, funding and even customers with over 1000 orders for the C919 coming from just Chinese airlines (Global Sources). A majority of its recent deliveries have also been to China’s three largest state-owned airlines: Air China, China Eastern and China Southern, so the central government is both the producer and the buyer (Salcedo). COMAC didn’t start out trying to do everything on its own, buying more complex parts such as engines from Western suppliers (Global Sources). These two differing approaches have resulted in very different meanings of “state-backed” for both companies. </p>
 
 
 <style>
 .pull{margin:40px 0;padding:20px 0 20px 22px;border-left:5px solid var(--mag);font-size:clamp(21px,3vw,27px);font-weight:800;line-height:1.3}
 </style>
-<blockquote class="pull">These two differing approaches have resulted in very different meanings of “state-backed” for both companies.</blockquote>
 
-<h2>Why the playbooks differ</h2>
+<h2>One State, Two Different Strategies</h2>
 <p>There are many reasons why the Chinese government has gone with different strategies to support both industries, the first of which being technological differences between the two industries, as well as their production volume. Manufacturing improves with repetition and each build teaches you something new, so the more units you build, the quicker you can learn and improve your manufacturing. In 2025, BYD sold about 4.55 million vehicles (The Nation Thailand), while COMAC only delivered 15 C919s (Global Sources). With millions of customers nationwide, EV makers are able to improve their products and manufacturing quickly, and because of fierce competition with other companies, they are more or less forced to. On the other hand, airliners can take a decade or more to develop and most foreign airlines won’t purchase them until they are certified by EASA, Europe’s aviation regulator, which is a process that experts expect to take 3-6 years (Nelson). Splitting such a small market between several competing firms would have left little experience to be gained for each company, and would likely result in bankruptcy for most companies. Therefore, backing a single company was the best option, at least in a strategic sense.</p>
 
-<figure class="chart"><img src="images/figure5csis.png" alt="Line chart of narrow-body jet deliveries 2020 to 2025, with COMAC far below Airbus and Boeing" loading="lazy"><figcaption>Narrow-body jet deliveries, 2020–2025: COMAC’s C919 compared with Airbus and Boeing. Source: Kennedy (2026b), CSIS; chart by Sabina Hung/CSIS.</figcaption></figure>
+<figure class="chart"><img src="images/figure5csis.png" alt="Line chart of narrow-body jet deliveries 2020 to 2025, with COMAC far below Airbus and Boeing" loading="lazy"><figcaption>Narrow-body jet deliveries, 2020–2025: COMAC’s C919 compared with Airbus and Boeing. Source: Kennedy (2026), CSIS; chart by Sabina Hung/CSIS.</figcaption></figure>
 
 
 <style>
@@ -123,26 +150,33 @@ figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.4}
 .track{height:26px;background:var(--line);border-radius:3px;overflow:hidden}
 .fill{height:100%;border-radius:3px}
 </style>
-<p>The second reason is economic need, or where development was needed most within China’s economy. EVs helped drive technological advancements in China that provided benefits to other industries. A report from Harvard pointed to environmental sustainability and energy security as some of Beijing’s main priorities, and that previous joint ventures with foreign automakers had largely failed to transfer technology back to Chinese firms (Howell et al.). China’s joint venture system dates back to 1994, when China limited foreign ownership to keep automotive powerhouses like Volkswagen and General Motors from dominating the Chinese market. Electric cars allowed China to skip ahead of combustion engines instead of spending copious amounts of time trying to catch up to companies with decades of experience. Each NEV also meant importing less oil from foreign countries and better environmental sustainability, and subsidizing buyers made it easier for them to choose the option that would drive these goals forward.</p>
-<p>The third reason is strategic importance, or how much control the state needed over its own economy. Aviation carries significant weight in both prestige and security that cars do not. Made in China 2025 even set a target of 70% self-sufficiency in core components for aerospace equipment (Laskai). When the Pentagon added COMAC to its list of Chinese military companies there was no reason given, but a report from RAND noted that Chinese airliners could be used to support military airlift in wartime (Aviation Week). The C919 is considered by the Chinese to be a symbol of national capability, so the Chinese government is further incentivized to support the industry through COMAC, as opposed to leaving it up to a free market to decide. EVs also mattered strategically and in 2026 BYD was added to the Pentagon’s list as well (The Next Web). The difference between these two industries in terms of strategic importance is not necessarily how much they mattered to the government, but more so how much control the government needed over the industry. For EVs, competing for consumers would reach Beijing’s goals faster than a state-backed company would be able to.</p>
+<p>The second reason is economic need, or where development was needed most within China’s economy. EVs helped drive technological advancements in China that provided benefits to other industries. A report from Harvard pointed to environmental sustainability and energy security as some of Beijing’s main priorities, and that previous joint ventures with foreign automakers had largely failed to transfer technology back to Chinese firms (Howell et al.). China’s joint venture system dates back to 1994, when China limited foreign ownership to keep automotive powerhouses like Volkswagen and General Motors from dominating the Chinese market (Howell et al.). Electric cars allowed China to skip ahead of combustion engines instead of spending copious amounts of time trying to catch up to companies with decades of experience. Each NEV also meant importing less oil from foreign countries and better environmental sustainability, and subsidizing buyers made it easier for them to choose the option that would drive these goals forward.</p>
+<aside class="cc" aria-label="Course connection"><b>Art of Literati</b><span>Goldstein, “Mei Lanfang and the Nationalization of the Peking Opera”</span><em>Between 1912 and 1930 Peking opera went from being just popular entertainment to being China’s national drama and Mei Lanfang’s tours of the world presented it as China itself. The C919 plays a very similar role in that it’s a symbol of China’s ability to build what only Boeing and Airbus could. That helps explain why Beijing continues to fund COMAC even in the face of missed targets.</em></aside>
+<p>The third reason is strategic importance, or how much control the state needed over its own economy. Aviation carries significant weight in both prestige and security that cars do not. Made in China 2025 even set a target of 70% self-sufficiency in core components for aerospace equipment (Laskai). When the Pentagon added COMAC to its list of Chinese military companies there was no reason given, but a report from RAND noted that Chinese airliners could be used to support military airlift in wartime (Trimble). The C919 is considered by the Chinese to be a symbol of national capability, so the Chinese government is further incentivized to support the industry through COMAC, as opposed to leaving it up to a free market to decide. EVs also mattered strategically and in 2026 BYD was added to the Pentagon’s list as well (Stan). The difference between these two industries in terms of strategic importance is not necessarily how much they mattered to the government, but more so how much control the government needed over the industry. For EVs, competing for consumers would reach Beijing’s goals faster than a state-backed company would be able to. </p>
 
 
-<h2>Each playbook has a price</h2>
+<h2>The Cost of Both Strategies</h2>
 <figure class="chart"><img src="images/figure21.png" alt="Bubble chart of changes in China’s global export share by sector, with automotive rising sharply and aerospace nearly flat" loading="lazy"><figcaption>Change in China’s global export share by sector, 2014–2019 vs. 2019–2024: automotive surged while aerospace barely moved. Source: Rhodium Group (2026), Figure 22; data from the International Trade Center.</figcaption></figure>
-<p>While both plans may seem successful on paper, neither have been a clean success. By shaping the EV market, China gained scale and cost leadership in the worldwide market, but at the expense of overcapacity and a destructive price war. By March 2026, discounts for BYD cars reached a record 10% (Burnett) and profit margins across the Chinese industry dropped to a thin 2.9% in Q1 2026 (Caixin Global). Fierce competition in the domestic EV market made them cheap at first, but is now pushing these companies toward losses.</p>
-<p>On the other hand, COMAC had many orders filled for its planes, but filled orders can’t supply experience, parts and foreign approval. The C919 still depends on western engines and avionics parts, with the foreign made LEAP 1-C engines facing export scrutiny from the US back in 2025 (ch-aviation). Furthermore, COMAC delivered only 15 out of 75 jets it had targeted for that year (Global Sources). The program lacks economies of scale and aviation manufacturing experience that a filled order book can’t create on its own.</p>
+<p>While both plans may seem successful on paper, neither has been a clean success. By shaping the EV market, China gained scale and cost leadership in the worldwide market, but at the expense of overcapacity and a destructive price war. By March 2026, discounts for BYD cars reached a record 10% (Burnett) and profit margins across the Chinese industry dropped to a thin 2.9% in Q1 2026 (Caixin Global). Fierce competition in the domestic EV market made them cheap at first, but is now pushing these companies toward losses.</p>
+<p>On the other hand, COMAC has a full order book, but orders alone can’t supply experience, parts and foreign approval. The C919 still depends on Western engines and avionics parts, with the foreign made LEAP-1C engines facing export scrutiny from the US back in 2025 (Salcedo). Furthermore, COMAC delivered only 15 out of 75 jets it had targeted for that year (Global Sources). The program lacks economies of scale and aviation manufacturing experience that a filled order book can’t create on its own. </p>
 
 
-<h2>Counterarguments</h2>
+<h2>The Case for State-Directed Industry</h2>
+<aside class="cc" aria-label="Course connection"><b>Urban Culture</b><span>Hao Jingfang, <i>Folding Beijing</i>; Buckingham &amp; Chan, “One City, Two Systems”</span><em>In <i>Folding Beijing</i>, social classes live in separate spaces and times; Buckingham and Chan show the plight of migrants who live in the city without the city’s benefits. Both works ask who state-led modernization is really for. The high speed rail linked 90+ cities, but who could afford to ride it and who actually built it? Buckingham and Chan’s title is also very much a mirror of this post’s own “one state, two strategies.”</em></aside>
 <p>However, there are some counterarguments to be made concerning these two industries. The first is that China has seen some success with state-directed industries before, namely with its high-speed rail system. Since 2004, foreign companies such as Kawasaki and Siemens have signed technology transfer contracts with China’s state-owned train makers and by 2015 more than 90 Chinese cities were connected by high-speed rail (Lin et al.). That being said, rail also had several advantages that commercial aviation did not. The rail industry received large amounts of foreign technology up front, and required no approval from foreign regulators before trains could be sold, unlike the C919.</p>
 <figure class="photo" style="margin:30px 0"><img src="images/fuxing.jpg" alt="A Fuxing high-speed train" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>A Fuxing high-speed train. Photo: ADD CREDIT, via Wikimedia Commons</figcaption></figure>
-<p>A second counterargument is that Airbus, which competes with Boeing as one of the largest airplane manufacturers in the world, initially started out as a government-backed project to go up against the US’s monopoly on commercial aviation. In 1967, the French, German and British governments agreed to cover the entire cost of developing its first aircraft, forming Airbus Industrie in 1970 (Works in Progress). While this shows that state-backed commercial aviation programs are possible, it also shows what we’re seeing with COMAC, which is that government-backed aviation programs take extensive amounts of time. Airbus took decades of government funding before it was truly on the same level as competitors like Boeing. Rather than proving the state-backed approach wrong, it shows that commercial aviation operates on much longer time scales than electric vehicles.</p>
+<p>A second counterargument is that Airbus, which competes with Boeing as one of the largest airplane manufacturers in the world, initially started out as a government-backed project to go up against U.S. dominance in commercial aviation. In 1967, the French, German and British governments agreed to cover the entire cost of developing its first aircraft, forming Airbus Industrie in 1970 (Works in Progress). While this shows that state-backed commercial aviation programs are possible, it also shows what we’re seeing with COMAC, which is that government-backed aviation programs take extensive amounts of time. Airbus took decades of government funding before it was truly on the same level as competitors like Boeing. Rather than proving the state-backed approach wrong, it shows that commercial aviation operates on much longer time scales than electric vehicles.</p>
 
 
-<h2>Conclusion</h2>
-<p>“State-backed” is an accurate label for both BYD and COMAC, but it doesn’t tell the whole story of these two companies. Under the same plan with a goal to make China more self-reliant, the Chinese government shaped a competitive electric vehicle market and created a state-owned champion in commercial aviation. Both approaches have had benefits and drawbacks for both programs. If you’re wanting to learn more about Chinese politics and economics, a more useful question to ask is how an industry is backed by the state and why the state has chosen to give the industry support through this method.</p>
+<h2>What “State-Backed” Really Means</h2>
+<p>“State-backed” is an accurate label for both BYD and COMAC, but it doesn’t tell the whole story of these two companies. Under the same plan with a goal to make China more self-reliant, the Chinese government shaped a competitive electric vehicle market and created a state-owned champion in commercial aviation. Both approaches have had benefits and drawbacks for both programs. If you want to understand Chinese politics and economics, a more useful question to ask is how an industry is backed by the state and why the state has chosen to give the industry support through this method.</p>
 
 
+<style>
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:30;pointer-events:none}
+.progress span{display:block;height:100%;width:0;background:var(--brown)}
+@media print{.progress{display:none}}
+</style>
 <style>
 .srcs{margin:56px 0 0;padding:26px 0 56px;border-top:3px solid var(--ink);font-size:14px;line-height:1.55}
 .srcs h2{font-size:22px;margin:0 0 14px}
@@ -152,28 +186,99 @@ figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.4}
 <section class="srcs">
   <h2>Sources</h2>
   <ul>
-<li><i>China’s electric vehicle bubble is starting to deflate</i>. (2023, June 26). Bloomberg. <a href="https://www.bloomberg.com/news/features/2023-06-26/china-s-electric-vehicle-bubble-is-starting-to-deflate">https://www.bloomberg.com/news/features/2023-06-26/china-s-electric-vehicle-bubble-is-starting-to-deflate</a></li>
+<li>Burnett, S. (2026, April 24). <i>China’s EV price war rages on as BYD sets record discounts</i>. Automotive World. <a href="https://www.automotiveworld.com/?p=465619">https://www.automotiveworld.com/?p=465619</a></li>
+<li><i>BYD’s 2025 global sales top 4.55 million as EV volumes surpass Tesla</i>. (2026, January 3). The Nation Thailand. <a href="https://www.nationthailand.com/business/automobile/40060710">https://www.nationthailand.com/business/automobile/40060710</a></li>
+<li><i>China’s </i><i>cutthroat EV market is squeezing out smaller players</i>. (2023, June 26). Bloomberg. <a href="https://www.bloomberg.com/news/features/2023-06-26/china-s-electric-vehicle-bubble-is-starting-to-deflate">https://www.bloomberg.com/news/features/2023-06-26/china-s-electric-vehicle-bubble-is-starting-to-deflate</a></li>
 <li><i>China’s next-generation industrial policy</i>. (2026, May 11). Rhodium Group. <a href="https://rhg.com/research/chinas-next-generation-industrial-policy/">https://rhg.com/research/chinas-next-generation-industrial-policy/</a></li>
 <li><i>China’s NIO receives investment from local government funds</i>. (2025, March 7). TechNode. <a href="https://technode.com/2025/03/07/chinas-nio-receives-investment-from-local-government-funds/">https://technode.com/2025/03/07/chinas-nio-receives-investment-from-local-government-funds/</a></li>
-<li>Burnett, S. (2026). <i>China’s EV price war rages on as BYD sets record discounts</i>. Automotive World. <a href="https://www.automotiveworld.com/?p=465619">https://www.automotiveworld.com/?p=465619</a></li>
-<li><i>BYD’s 2025 global sales top 4.55 million as EV volumes surpass Tesla</i>. (2026, January 3). The Nation Thailand. <a href="https://www.nationthailand.com/business/automobile/40060710">https://www.nationthailand.com/business/automobile/40060710</a></li>
-<li>DiPippo, G., Sine, J., &amp; Lenain, B. (2026). <i>China’s techno-industrial strategy in the Xi era: Producing under pressure</i>. RAND Corporation. <a href="https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4000/RRA4012-1/RAND_RRA4012-1.pdf">https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4000/RRA4012-1/RAND_RRA4012-1.pdf</a></li>
+<li><i>Deepening profit squeeze strains Chinese automakers</i>. (2026, April 24). Caixin Global. <a href="https://www.caixinglobal.com/2026-04-24/in-depth-deepening-profit-squeeze-strains-chinese-automakers-102437606.html">https://www.caixinglobal.com/2026-04-24/in-depth-deepening-profit-squeeze-strains-chinese-automakers-102437606.html</a></li>
 <li><i>How Airbus took off</i>. (2025, October 29). Works in Progress. <a href="https://worksinprogress.co/issue/how-airbus-took-off/">https://worksinprogress.co/issue/how-airbus-took-off/</a></li>
 <li>Howell, S., Lee, H., &amp; Heal, A. (2015). <i>Leapfrogging or stalling out? Electric vehicles in China</i>. Harvard Kennedy School. <a href="https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/files/RPP_2015_07_Howell.pdf">https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/files/RPP_2015_07_Howell.pdf</a></li>
 <li>Kennedy, S. (2024, June 20). <i>The Chinese EV dilemma: Subsidized yet striking</i>. Center for Strategic and International Studies. <a href="https://www.csis.org/blogs/trustee-china-hand/chinese-ev-dilemma-subsidized-yet-striking">https://www.csis.org/blogs/trustee-china-hand/chinese-ev-dilemma-subsidized-yet-striking</a></li>
-<li>Kennedy, S. (2026a). <i>The power of innovation: The strategic value of China’s high-tech drive</i>. Center for Strategic and International Studies. <a href="https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-03/260302_Kennedy_Innovation_Drive.pdf">https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-03/260302_Kennedy_Innovation_Drive.pdf</a></li>
-<li>Kennedy, S. (2026b, May 22). <i>China’s high-tech drive in 10 charts</i>. Center for Strategic and International Studies. <a href="https://www.csis.org/analysis/chinas-high-tech-drive-10-charts">https://www.csis.org/analysis/chinas-high-tech-drive-10-charts</a></li>
+<li>Kennedy, S. (2026, May 22). <i>China’s high-tech drive in 10 charts</i>. Center for Strategic and International Studies. <a href="https://www.csis.org/analysis/chinas-high-tech-drive-10-charts">https://www.csis.org/analysis/chinas-high-tech-drive-10-charts</a></li>
 <li>Laskai, L. (2018, March 28). <i>Why does everyone hate Made in China 2025?</i> Council on Foreign Relations. <a href="https://www.cfr.org/blog/why-does-everyone-hate-made-china-2025">https://www.cfr.org/blog/why-does-everyone-hate-made-china-2025</a></li>
 <li>Lin, Y., Qin, Y., &amp; Xie, Z. (n.d.). <i>International technology transfer and domestic innovation: Evidence from the high-speed rail sector in China</i>. LSE Business Review. <a href="https://blogs.lse.ac.uk/businessreview/?p=9622">https://blogs.lse.ac.uk/businessreview/?p=9622</a></li>
-<li>Naughton, B. (2021). <i>The rise of China’s industrial policy, 1978 to 2020</i>. UNAM. <a href="https://ucigcc.org/wp-content/uploads/2022/06/Naughton2021_Industrial_Policy_in_China_CECHIMEX-All.pdf">https://ucigcc.org/wp-content/uploads/2022/06/Naughton2021_Industrial_Policy_in_China_CECHIMEX-All.pdf</a></li>
-<li><i>Pentagon identifies Comac as Chinese military contractor</i>. (n.d.). Aviation Week. <a href="https://aviationweek.com/defense/budget-policy-operations/pentagon-identifies-comac-chinese-military-contractor">https://aviationweek.com/defense/budget-policy-operations/pentagon-identifies-comac-chinese-military-contractor</a></li>
-<li>U.S.-China Economic and Security Review Commission. (2025, November 14). <i>Made in China 2025: Evaluating China’s performance</i>. <a href="https://www.uscc.gov/research/made-china-2025-evaluating-chinas-performance">https://www.uscc.gov/research/made-china-2025-evaluating-chinas-performance</a></li>
-<li><i>US caps aircraft parts exports to COMAC</i>. (2026). ch-aviation. <a href="https://www.ch-aviation.com/news/172507-us-caps-aircraft-parts-exports-to-comac-report">https://www.ch-aviation.com/news/172507-us-caps-aircraft-parts-exports-to-comac-report</a></li>
+<li>Naughton, B. (2021). <i>The rise of China’s industrial policy, 1978 to 2020</i>. <a href="https://ucigcc.org/wp-content/uploads/2022/06/Naughton2021_Industrial_Policy_in_China_CECHIMEX-All.pdf">https://ucigcc.org/wp-content/uploads/2022/06/Naughton2021_Industrial_Policy_in_China_CECHIMEX-All.pdf</a></li>
+<li>Nelson, J. (2026, January 16). <i>China’s C919 narrow-body jet undergoes European flight tests</i>. Australian Aviation. <a href="https://australianaviation.com.au/?p=1427740">https://australianaviation.com.au/?p=1427740</a></li>
+<li>Salcedo, D. A. (2026, October 7). <i>US caps aircraft parts exports to COMAC</i>. ch-aviation. <a href="https://www.ch-aviation.com/news/172507-us-caps-aircraft-parts-exports-to-comac-report">https://www.ch-aviation.com/news/172507-us-caps-aircraft-parts-exports-to-comac-report</a></li>
+<li>Stan, A. M. (2026, June 8). <i>Pentagon adds Alibaba, Baidu, BYD, and Unitree to its Chinese military companies list</i>. The Next Web. <a href="https://thenextweb.com/news/pentagon-1260h-alibaba-baidu-byd-unitree-chinese-military">https://thenextweb.com/news/pentagon-1260h-alibaba-baidu-byd-unitree-chinese-military</a></li>
+<li>Trimble, S. (2025, January 7). <i>Pentagon identifies Comac as Chinese military contractor</i>. Aviation Week. <a href="https://aviationweek.com/defense/budget-policy-operations/pentagon-identifies-comac-chinese-military-contractor">https://aviationweek.com/defense/budget-policy-operations/pentagon-identifies-comac-chinese-military-contractor</a></li>
 <li><i>US export restrictions hinder C919 production and delivery targets</i>. (2026, October 5). Global Sources. <a href="https://www.globalsources.com/sourcing-digest/us-export-restrictions-hinder-c919-production-and-delivery-targets/">https://www.globalsources.com/sourcing-digest/us-export-restrictions-hinder-c919-production-and-delivery-targets/</a></li>
-
+<li>U.S.-China Economic and Security Review Commission. (2025, November 14). <i>Made in China 2025: Evaluating China’s performance</i>. U.S.-China Economic and Security Review Commission. <a href="https://www.uscc.gov/research/made-china-2025-evaluating-chinas-performance">https://www.uscc.gov/research/made-china-2025-evaluating-chinas-performance</a></li>
   </ul>
+  <h2 style="margin-top:34px">AI Usage Statement</h2>
+<p>AI (Claude Opus 5.5) was used to assist with research, namely finding sources. It was also used to write the HTML code to properly format the content into a webpage</p>
 </section>
 </main>
-<footer style="text-align:center;font-size:13px;color:var(--soft);padding:0 20px 40px">© 2026 Chase Miller</footer>
+<style>
+html{scroll-behavior:smooth}
+main h2{scroll-margin-top:24px}
+.toc{position:fixed;top:96px;left:max(16px,calc(50% - 360px - 250px));width:214px;font-family:Lora,Georgia,serif;font-size:13.5px;line-height:1.35;z-index:20;box-sizing:border-box;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s}
+.toc.show{opacity:1;visibility:visible;transform:none}
+.toc .toc-h{font-family:"Yeseva One",Georgia,serif;font-size:18px;letter-spacing:0;text-transform:none;color:var(--brown);margin:0 0 8px 18px;font-weight:400;line-height:1.1}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{position:relative;display:block;padding:4px 0 4px 18px;color:var(--soft);text-decoration:none;transition:color .15s}
+.toc a::before{content:"";position:absolute;left:0;top:.58em;width:11px;height:11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='8.5' fill='none' stroke='%23b8232f' stroke-width='2'/%3E%3Crect x='7' y='7' width='6' height='6' fill='none' stroke='%23b8232f' stroke-width='2'/%3E%3C/svg%3E") no-repeat center/contain;opacity:0;transition:opacity .15s}
+.toc a:hover{color:var(--ink)}
+.toc a.active{color:var(--brown);font-style:italic}
+.toc a.active::before{opacity:1}
+@media (prefers-color-scheme:dark){.toc a::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='8.5' fill='none' stroke='%23ff8a8e' stroke-width='2'/%3E%3Crect x='7' y='7' width='6' height='6' fill='none' stroke='%23ff8a8e' stroke-width='2'/%3E%3C/svg%3E")}}
+.toc-btn{display:none}
+@media(max-width:1199px){
+ .toc{left:auto;right:16px;top:auto;bottom:76px;width:250px;background:var(--land);border:1px solid var(--line);border-radius:8px;padding:14px 14px 10px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+ .toc.show{opacity:0;visibility:hidden}
+ .toc.open{opacity:1;visibility:visible;transform:none}
+ .toc-btn{display:flex;align-items:center;gap:6px;position:fixed;right:16px;bottom:20px;z-index:21;background:var(--sea);color:#fff;border:0;border-radius:999px;padding:10px 16px;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.2);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+ .toc-btn.show{opacity:1;visibility:visible}
+}
+@media print{.toc,.toc-btn{display:none}}
+</style>
+<nav class="toc" id="toc" aria-label="Table of contents"><p class="toc-h">Contents</p><ol></ol></nav>
+<button class="toc-btn" id="tocBtn" aria-controls="toc" aria-expanded="false">&#9776; Contents</button>
+<footer style="text-align:center;font-size:13px;color:var(--soft);padding:0 20px 40px">Chase Miller · CHIN 3400, Georgia Tech, Fall 2026</footer>
+<script>
+(function(){
+  var toc=document.getElementById('toc'),list=toc.querySelector('ol'),btn=document.getElementById('tocBtn'),main=document.querySelector('main'),hero=document.querySelector('.hero');
+  var items=[{el:main,label:'Introduction',id:'introduction'}];
+  main.querySelectorAll('h2').forEach(function(h){
+    var id=h.id||h.textContent.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+    h.id=id;items.push({el:h,label:h.textContent,id:id});
+  });
+  main.id=main.id||'introduction';items[0].id=main.id;
+  items.forEach(function(it){
+    var li=document.createElement('li'),a=document.createElement('a');
+    a.href='#'+it.id;a.textContent=it.label;it.a=a;li.appendChild(a);list.appendChild(li);
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      var y=it.el===main?(hero?hero.offsetHeight:0):it.el.getBoundingClientRect().top+window.scrollY-24;
+      window.scrollTo({top:y,behavior:'smooth'});
+      try{history.replaceState(null,'','#'+it.id)}catch(_){}
+      toc.classList.remove('open');btn.setAttribute('aria-expanded','false');
+    });
+  });
+  btn.addEventListener('click',function(){var o=toc.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+  document.addEventListener('click',function(e){if(!toc.contains(e.target)&&e.target!==btn&&!btn.contains(e.target)){toc.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+  function update(){
+    var past=window.scrollY>(hero?hero.offsetHeight-80:200);
+    toc.classList.toggle('show',past);btn.classList.toggle('show',past);
+    if(!past){toc.classList.remove('open')}
+    var cur=items[0],line=window.innerHeight*0.3;
+    items.slice(1).forEach(function(it){if(it.el.getBoundingClientRect().top<line)cur=it});
+    if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=items[items.length-1];
+    items.forEach(function(it){it.a.classList.toggle('active',it===cur)});
+  }
+  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();
+})();
+</script>
+<script>
+(function(){
+  var bar=document.querySelector('.progress span');
+  function up(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?Math.min(100,window.scrollY/h*100):0)+'%';
+  }
+  window.addEventListener('scroll',up,{passive:true});window.addEventListener('resize',up);up();
+})();
+</script>
 </body>
 </html>
